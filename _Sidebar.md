@@ -1,3 +1,3 @@
-# Modules
-
-[Memory](Memory)
+## Modules
+[Memory](Memory)  
+[Types](Types)  
